@@ -2,12 +2,12 @@
 DELIMITER $$
 
 -- Before each update, compare the old and the new email
-CREATE TRIGGER reset_valid_email 
-BEFORE UPDATE ON users 
+CREATE TRIGGER reset_valid_email
+BEFORE UPDATE ON users
 FOR EACH ROW
-BEGIN 
+BEGIN
     IF OLD.email <> NEW.email THEN
-    SET NEW.valid_email = 0
+        SET NEW.valid_email = 0;
     END IF;
 END$$
 
