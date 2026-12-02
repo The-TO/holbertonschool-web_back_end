@@ -1,6 +1,7 @@
-
+-- Creates a function SafeDiv that returns a / b, or 0 when b is 0
 DELIMITER $$
 
+-- Safe division: never divide by zero
 CREATE FUNCTION SafeDiv(a INT, b INT)
 RETURN FLOAT
 DETERMINISTIC
