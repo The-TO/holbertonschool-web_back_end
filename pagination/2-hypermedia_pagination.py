@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """
-Helper module that converts pagination parameters into list indexes.
+Hypermedia pagination of a dataset of popular baby names.
 """
 import csv
 import math
-from typing import List, Tuple
+from typing import Any, Dict, List, Tuple
 
 
 def index_range(page: int, page_size: int) -> Tuple[int, int]:
@@ -24,6 +24,7 @@ class Server:
     DATA_FILE = "Popular_Baby_Names.csv"
 
     def __init__(self):
+        """Initialize the server with an empty dataset cache."""
         self.__dataset = None
 
     def dataset(self) -> List[List]:
