@@ -3,7 +3,7 @@ DELIMITER $$
 
 -- Safe division: never divide by zero
 CREATE FUNCTION SafeDiv(a INT, b INT)
-RETURN FLOAT
+RETURNS FLOAT
 DETERMINISTIC
 BEGIN
     IF b = 0 THEN
