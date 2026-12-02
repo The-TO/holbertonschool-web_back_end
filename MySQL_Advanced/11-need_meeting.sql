@@ -5,4 +5,4 @@ SELECT score INT
 FROM students
 WHERE score < 80
 AND (last_meeting < SUBDATE(CURDATE(), INTERVAL 1 MOUNTH)
-OR last_meeting IS NULL)
+OR last_meeting IS NULL);
